@@ -4,6 +4,8 @@
 
 **Сайт:** https://osnova.site-sd.workers.dev
 
+<img width="2222" height="2382" alt="osnova-site" src="https://github.com/user-attachments/assets/5badf03c-658d-484d-9bde-d035c2727916" />
+
 ## О проекте
 
 Сайт знакомит с направлениями обучения, помогает подобрать формат занятий и показывает реальный пример учебной задачи с пошаговой анимацией решения.
